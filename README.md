@@ -3,7 +3,7 @@
 ㅤ
 
 <div align="center">
-    $\color{#000000}{\text{alt account of}}$ [@theemotionalside](https://github.com/theemotionalside)
+    alt account of [theemotionalside](https://github.com/theemotionalside)
 </div>
 
 ㅤ
