@@ -3,7 +3,9 @@
 ㅤ
 
 <div align="center">
-    alt account of [theemotionalside](https://github.com/theemotionalside)
+
+alt account of [@theemotionalside](https://github.com/theemotionalside)
+    
 </div>
 
 ㅤ
